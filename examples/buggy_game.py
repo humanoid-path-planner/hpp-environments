@@ -142,13 +142,8 @@ class PlayerCar(Car):
             pv(self.position)
 
     def check(self, xLimit, yLimit):
-        return (
-            True
-            if (
-                xLimit[0] <= self.position[0]
-                and yLimit[0] <= self.position[1] <= yLimit[1]
-            )
-            else False
+        return bool(
+            xLimit[0] <= self.position[0] and yLimit[0] <= self.position[1] <= yLimit[1]
         )
 
 
@@ -201,13 +196,8 @@ class IACar(Car):
                 iv(config)
 
     def check(self, xLimit, yLimit):
-        return (
-            True
-            if (
-                xLimit[0] <= self.position[0]
-                and yLimit[0] <= self.position[1] <= yLimit[1]
-            )
-            else False
+        return bool(
+            xLimit[0] <= self.position[0] and yLimit[0] <= self.position[1] <= yLimit[1]
         )
 
     def reset(self):
